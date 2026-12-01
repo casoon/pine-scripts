@@ -74,8 +74,8 @@ Two hard limits that apply **everywhere**, including internal notes:
 ## Strategy infrastructure
 
 Strategy files live in `strategies/<name>/`. **All of them are standalone and hand-maintained.**
-There is no generator — `scripts/build_strategies.py` was removed on 2026-09-08; its knowledge
-now lives in the Claude Code skill `strategy-from-indicator`.
+There is no generator (the former `scripts/build_strategies.py` is gone); its knowledge lives in
+the skill `strategy-from-indicator`.
 
 Use that skill whenever a strategy is built from an indicator or pulled back in line with a
 changed indicator. It carries the standard input groups, the exit patterns, the
