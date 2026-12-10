@@ -10,6 +10,7 @@ export default defineConfig({
   integrations: [
     casoonPages({
       name: 'pine-scripts',
+      casoon: { path: '/softwareentwicklung/', label: 'Softwareentwicklung' },
       description:
         'Experimental TradingView indicators and strategies in Pine Script v6: market structure, trend, momentum and confluence. For learning, not advice.',
       tagline: 'Experimental TradingView indicators',
